@@ -1,6 +1,6 @@
 {
   "name": "ESPHome M5 BTProxy",
-  "version": "2026.11.3",
+  "version": "2026.12.2",
   "home_assistant_domain": "esphome",
   "new_install_skip_erase": false,
   "builds": [
@@ -8,15 +8,15 @@
       "chipFamily": "ESP32",
       "ota": {
         "path": "m5-btproxy-esp32.ota.bin",
-        "md5": "b4c9471295331acd9be9bb179e4e4668",
-        "sha256": "2d633e2fbe9dabf606dc01cae47f3a10c08defc9591e37ddb55dbbd5676779bf"
+        "md5": "7c26037c28b85fc990bb926297d5a596",
+        "sha256": "f099e9bba47a0220fa032b345cb69026e02d25c89ab48358d526a9132c3111dd"
       },
       "parts": [
         {
           "path": "m5-btproxy-esp32.factory.bin",
           "offset": 0,
-          "md5": "bc310318ac8260738a65041317426fc8",
-          "sha256": "ad6da280f339917e1a681958f91338ef88fc749580a339b00beb43ab4a6c55f2"
+          "md5": "0c03820afc5f98d6f37cfb28711c203b",
+          "sha256": "53ffa7945506511c41c40a0030d0de86160a8fd339fc39e9b936e0474bf23b38"
         }
       ]
     },
@@ -24,15 +24,15 @@
       "chipFamily": "ESP32-C6",
       "ota": {
         "path": "m5-btproxy-esp32c6.ota.bin",
-        "md5": "61a8a3715d0a0391c8a9496fec40fcb1",
-        "sha256": "e3c3567b4fb26bade1875b03fb6687d9d9df4811ce0ce82f47f46d124feb0115"
+        "md5": "de07cf32f9d0fb75487587ee8c9a218c",
+        "sha256": "33a52da2096a218b378cb1be9b1ee5767083bed8f8e864f32fa1d4c65f37a609"
       },
       "parts": [
         {
           "path": "m5-btproxy-esp32c6.factory.bin",
           "offset": 0,
-          "md5": "3abb70b6b5b7bab1e08014fec9f81203",
-          "sha256": "80be4cad95a1c8bf69c5baf3fe3b4ec6159c583535ef8bec8afca7a1c892ca0a"
+          "md5": "a7350b25b2207b08941c72f81a00c892",
+          "sha256": "f8ce3d39012c63a18c01274f79775586a4760e2aa004570a6908abfb4781035f"
         }
       ]
     },
@@ -40,15 +40,15 @@
       "chipFamily": "ESP32-S3",
       "ota": {
         "path": "m5-btproxy-esp32s3.ota.bin",
-        "md5": "4e97da42f79b6864fb67d798d6c61105",
-        "sha256": "ef633efdbfc043ba02f84ea3553393f26fe601f7f987e206e4444be9b619a6f4"
+        "md5": "f67de24d3a8b1bb18a9d7732c042b25a",
+        "sha256": "6e5952135ddea388b44baa5f7d7153eea98a57e66bdca5b46c3b6259eb5557c1"
       },
       "parts": [
         {
           "path": "m5-btproxy-esp32s3.factory.bin",
           "offset": 0,
-          "md5": "324bffd7cc5013677d62d7ebf1b33089",
-          "sha256": "a13281344c978d68d1f9de032d2f0b8266eb8d3b91b26361b673d4bbf4b7f938"
+          "md5": "09da159f5f631a4c92fe324adf7f618c",
+          "sha256": "422af53affaba5511856bea898e2de41f0c01bd1ffc976e10c9c54ebdc0bf978"
         }
       ]
     }
