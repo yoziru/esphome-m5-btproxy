@@ -13,7 +13,9 @@ jobs:
         file:
           - esphome-m5-btproxy-m5stack-atom.yml
           - esphome-m5-btproxy-m5stack-atoms3.yml
+          - esphome-m5-btproxy-m5stack-atoms3-i2c.yml
           - esphome-m5-btproxy-m5stack-nanoc6.yml
+          - esphome-m5-btproxy-m5stack-nanoc6-i2c.yml
     steps:
       - uses: actions/checkout@v7.0.1
       - name: Mock secrets.yaml from example
