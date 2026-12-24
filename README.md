@@ -18,6 +18,8 @@ Prebuilt firmware for the Atom Lite, AtomS3 and NanoC6 (not the I2C variants) ca
 
 ## Installation
 
+Requires Home Assistant 2026.9.0 or newer: update it before the device, or every entity is removed and recreated.
+
 ### ESPHome Device Builder (recommended)
 
 If you run the [ESPHome add-on](https://esphome.io/guides/getting_started_hassio.html) in Home Assistant:
