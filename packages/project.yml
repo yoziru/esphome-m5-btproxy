@@ -1,7 +1,7 @@
 esphome:
   project:
     name: yoziru.esphome-m5-btproxy
-    version: "2026.10.1"
+    version: "2026.11.3"
 
 # Setup BLE config
 esp32_ble_tracker:
