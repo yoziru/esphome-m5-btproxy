@@ -2,15 +2,15 @@
   "chipFamily": "ESP32-C6",
   "ota": {
     "path": "m5-btproxy-esp32c6.ota.bin",
-    "md5": "de07cf32f9d0fb75487587ee8c9a218c",
-    "sha256": "33a52da2096a218b378cb1be9b1ee5767083bed8f8e864f32fa1d4c65f37a609"
+    "md5": "55c5cfc76c02067774186afef121dc22",
+    "sha256": "b683b0262b716e121dcd2ba3d50df69f990d984f10200134c79b45cfdcfcddd0"
   },
   "parts": [
     {
       "path": "m5-btproxy-esp32c6.factory.bin",
       "offset": 0,
-      "md5": "a7350b25b2207b08941c72f81a00c892",
-      "sha256": "f8ce3d39012c63a18c01274f79775586a4760e2aa004570a6908abfb4781035f"
+      "md5": "ccd25b506970ec887ba35e37870033b9",
+      "sha256": "b9173a09d9f29b4406845da97e6b1e79cc851b1b14fba4689eb6c883cb96b4ed"
     }
   ]
 }
