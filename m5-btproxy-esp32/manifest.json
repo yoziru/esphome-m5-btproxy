@@ -2,15 +2,15 @@
   "chipFamily": "ESP32",
   "ota": {
     "path": "m5-btproxy-esp32.ota.bin",
-    "md5": "a2943eaa164a38693cc166e58d524e15",
-    "sha256": "b378c84b22aab60cff8c40b5168cf16dd8680291d61b40fcacb6abe206db67c8"
+    "md5": "cbd5462bf126c2125f113661263241f5",
+    "sha256": "cf871b8f5d52447ad29982529b1ab63e8bb9de3a13372d2e95188b292077278a"
   },
   "parts": [
     {
       "path": "m5-btproxy-esp32.factory.bin",
       "offset": 0,
-      "md5": "9ac80fd0b84065e9f8300c9359c9f6e8",
-      "sha256": "def1ce9b3158428d72353acb33d25ca57a6c4cba97835f1aa082621930f0542a"
+      "md5": "809f00bb6726254fffcd8aa86c5d0301",
+      "sha256": "0bd775c37155efb8ce35f1c7e8d9831a3234f0a6d85e0c441ca7cdf5ed228df4"
     }
   ]
 }
